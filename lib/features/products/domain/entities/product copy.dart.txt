@@ -1,0 +1,41 @@
+import 'package:equatable/equatable.dart';
+
+/// Сущность товара (Domain Layer)
+/// Не зависит от платформы и фреймворка
+class Product extends Equatable {
+  final String id;
+  final String name;
+  final double price;
+  final String? imageUrl;
+
+  const Product({
+    required this.id,
+    required this.name,
+    required this.price,
+    this.imageUrl,
+  });
+
+  /// Проверка доступности товара
+  bool get canBePurchased => isAvailable && stock > 0;
+
+  /// Получить скидку за количество
+  double getDiscountedPrice(int quantity) {
+    if (quantity >= 10) return price * 0.9; // 10% скидка
+    if (quantity >= 5) return price * 0.95; // 5% скидка
+    return price;
+  }
+
+  @override
+  List<Object?> get props => [
+    id,
+    name,
+    description,
+    price,
+    category,
+    stock,
+    imageUrl,
+    rating,
+    isAvailable,
+    createdAt,
+  ];
+}
