@@ -1,4 +1,4 @@
-import 'package:pos_flutter/features/products/domain/entities/product.dart';
+import 'package:pos_flutter/features/products/domain/product_entity.dart';
 import 'package:dio/dio.dart';
 
 class ProductRemoteDataSource {

@@ -1,5 +1,5 @@
-import 'package:pos_flutter/features/products/domain/entities/product.dart';
-import 'package:pos_flutter/features/products/domain/repositories/product_repository.dart';
+import 'package:pos_flutter/features/products/domain/product_entity.dart';
+import 'package:pos_flutter/features/products/domain/product_repository.dart';
 
 import 'product_local_datasource.dart';
 import 'product_remote_datasource.dart';

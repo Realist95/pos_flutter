@@ -1,5 +1,5 @@
 import 'package:pos_flutter/core/local_storage_service.dart';
-import 'package:pos_flutter/features/products/domain/entities/product.dart';
+import 'package:pos_flutter/features/products/domain/product_entity.dart';
 
 class ProductLocalDataSource {
   final LocalStorageService localStorageService;
