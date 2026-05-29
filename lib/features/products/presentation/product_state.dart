@@ -1,3 +1,5 @@
+import 'package:pos_flutter/features/products/domain/entities/product.dart';
+
 abstract class ProductState {
   const ProductState();
 }
@@ -14,9 +16,23 @@ class ProductLoading extends ProductState {
 
 /// Товары успешно загружены
 class ProductLoaded extends ProductState {
-  final List<dynamic> products; // Список товаров
+  final List<ProductEntity> allProducts;
+  final List<ProductEntity> filteredProducts;
+  final List<ProductEntity> pageProducts;
+  final String filter;
+  final int currentPage;
+  final int pageSize;
+  final int totalPages;
 
-  const ProductLoaded(this.products);
+  const ProductLoaded({
+    required this.allProducts,
+    required this.filteredProducts,
+    required this.pageProducts,
+    required this.filter,
+    required this.currentPage,
+    required this.pageSize,
+    required this.totalPages,
+  });
 }
 
 /// Ошибка загрузки товаров
