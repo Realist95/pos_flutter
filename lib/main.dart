@@ -5,7 +5,7 @@ import 'package:pos_flutter/core/sqlite_storage_service.dart';
 import 'package:pos_flutter/features/products/data/product_local_datasource.dart';
 import 'package:pos_flutter/features/products/data/product_remote_datasource.dart';
 import 'package:pos_flutter/features/products/data/product_repository_impl.dart';
-import 'package:pos_flutter/features/products/domain/usecases/product_usecases.dart';
+import 'package:pos_flutter/features/products/domain/product_usecases.dart';
 import 'package:pos_flutter/features/products/presentation/product_event.dart';
 import 'package:pos_flutter/features/products/presentation/product_screen.dart';
 import 'package:pos_flutter/features/products/presentation/products_bloc.dart';

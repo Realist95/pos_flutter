@@ -1,6 +1,6 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:pos_flutter/features/products/domain/entities/product.dart';
-import 'package:pos_flutter/features/products/domain/usecases/product_usecases.dart';
+import 'package:pos_flutter/features/products/domain/product_entity.dart';
+import 'package:pos_flutter/features/products/domain/product_usecases.dart';
 
 import 'product_event.dart';
 import 'product_state.dart';
